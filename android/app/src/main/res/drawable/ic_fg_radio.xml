@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Radio body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,44h48c2.2,0 4,1.8 4,4v28c0,2.2 -1.8,4 -4,4H30c-2.2,0 -4,-1.8 -4,-4V48C26,45.8 27.8,44 30,44z"/>
+    <!-- Antenna -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M40,44L60,28L62,30L42,44z"/>
+    <!-- Antenna tip -->
+    <path
+        android:fillColor="#B29BFF"
+        android:pathData="M61,28m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+    <!-- Speaker circle -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M45,62m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0"/>
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M45,62m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0"/>
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M45,62m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+    <!-- Dial/tuner area -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M62,52h14v4H62z"/>
+    <path
+        android:fillColor="#B29BFF"
+        android:pathData="M68,51h4v6h-4z"/>
+    <!-- Volume dots -->
+    <path android:fillColor="#B29BFF" android:pathData="M64,62m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"/>
+    <path android:fillColor="#BDBDBD" android:pathData="M72,62m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"/>
+</vector>

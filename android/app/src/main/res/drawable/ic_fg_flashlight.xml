@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Light beam -->
+    <path
+        android:fillColor="#FFF9C4"
+        android:pathData="M44,28L38,44h32L64,28z"/>
+    <!-- Flashlight head -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,44h32v6H38z"/>
+    <!-- Flashlight body -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M40,50h28v24c0,2 -2,4 -4,4H44c-2,0 -4,-2 -4,-4V50z"/>
+    <!-- Button -->
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M50,56h8v6h-8z"/>
+    <!-- Button highlight -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M50,58h8v2h-8z"/>
+    <!-- Lens circle -->
+    <path
+        android:fillColor="#FFF9C4"
+        android:pathData="M54,44m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0"/>
+    <path
+        android:fillColor="#FFEE58"
+        android:pathData="M54,44m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+    <!-- Body details -->
+    <path android:fillColor="#BDBDBD" android:pathData="M40,64h28v2H40z"/>
+    <path android:fillColor="#BDBDBD" android:pathData="M40,70h28v2H40z"/>
+</vector>

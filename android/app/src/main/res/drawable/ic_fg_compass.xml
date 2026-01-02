@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Compass body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-26,0a26,26 0,1 1,52 0a26,26 0,1 1,-52 0"/>
+    <!-- Inner ring -->
+    <path
+        android:fillColor="#F0F0F0"
+        android:pathData="M54,54m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0"/>
+    <!-- Cardinal marks N -->
+    <path android:fillColor="#E53935" android:pathData="M52,33h4v4h-4z"/>
+    <!-- Cardinal marks S -->
+    <path android:fillColor="#757575" android:pathData="M52,71h4v4h-4z"/>
+    <!-- Cardinal marks E -->
+    <path android:fillColor="#757575" android:pathData="M71,52h4v4h-4z"/>
+    <!-- Cardinal marks W -->
+    <path android:fillColor="#757575" android:pathData="M33,52h4v4h-4z"/>
+    <!-- Compass needle N (red) -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M54,38L50,54L54,52L58,54z"/>
+    <!-- Compass needle S (white/gray) -->
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M54,70L50,54L54,56L58,54z"/>
+    <!-- Center circle -->
+    <path
+        android:fillColor="#66BB6A"
+        android:pathData="M54,54m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0"/>
+</vector>

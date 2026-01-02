@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clock face -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-26,0a26,26 0,1 1,52 0a26,26 0,1 1,-52 0"/>
+    <!-- Inner ring -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M54,54m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0"/>
+    <!-- Hour marks -->
+    <path android:fillColor="#333333" android:pathData="M53,33h2v5h-2z"/>
+    <path android:fillColor="#333333" android:pathData="M53,70h2v5h-2z"/>
+    <path android:fillColor="#333333" android:pathData="M70,53h5v2h-5z"/>
+    <path android:fillColor="#333333" android:pathData="M33,53h5v2h-5z"/>
+    <!-- Hour hand (pointing to ~10) -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M54,54L44,40"
+        android:strokeWidth="3"
+        android:strokeColor="#333333"/>
+    <path
+        android:fillColor="#333333"
+        android:pathData="M52.5,54L43,41.5L45,39.5L55.5,54z"/>
+    <!-- Minute hand (pointing to ~2) -->
+    <path
+        android:fillColor="#42A5F5"
+        android:pathData="M53,54.5L65,42L66,43L55,54.5z"/>
+    <!-- Center dot -->
+    <path
+        android:fillColor="#42A5F5"
+        android:pathData="M54,54m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"/>
+</vector>

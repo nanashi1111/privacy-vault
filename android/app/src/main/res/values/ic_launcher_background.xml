@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background colors for adaptive launcher icons -->
+    <color name="ic_bg_calculator">#1E1E1E</color>
+    <color name="ic_bg_calc_blue">#0D2137</color>
+    <color name="ic_bg_calc_orange">#2A1800</color>
+    <color name="ic_bg_calc_purple">#1A0A2E</color>
+    <color name="ic_bg_calc_red">#2A0A0A</color>
+    <color name="ic_bg_calc_green">#0A2A0A</color>
+    <color name="ic_bg_calc_amber">#2A2200</color>
+    <color name="ic_bg_calc_slate">#1E2A30</color>
+    <color name="ic_bg_clock">#1A237E</color>
+    <color name="ic_bg_weather">#0288D1</color>
+    <color name="ic_bg_notes">#5D4037</color>
+    <color name="ic_bg_music">#880E4F</color>
+    <color name="ic_bg_compass">#1B5E20</color>
+    <color name="ic_bg_radio">#311B92</color>
+    <color name="ic_bg_flashlight">#37474F</color>
+</resources>
