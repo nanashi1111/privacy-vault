@@ -1,0 +1,46 @@
+PRIVACY VAULT - INSTALLATION (macOS 10.15 or later, Apple Silicon & Intel)
+=========================================================================
+
+1. Drag "Privacy Vault" onto the "Applications" folder in this window.
+2. Open Applications and double-click Privacy Vault.
+
+This early version is not yet notarized by Apple, so macOS will say it
+"cannot verify" the app the first time. To allow it:
+
+  macOS 15 Sequoia and later:
+    a. Double-click the app, then click "Done" in the warning.
+    b. Open System Settings > Privacy & Security, scroll down to
+       "Privacy Vault was blocked..." and click "Open Anyway".
+    c. Confirm with your password / Touch ID. You only do this once.
+
+  macOS 14 Sonoma and earlier:
+    Right-click (Control-click) the app > Open > Open.
+
+Verify your download: compare the SHA-256 checksum published on our
+website with:   shasum -a 256 ~/Downloads/PrivacyVault-*.dmg
+
+Your data never leaves this computer. No account, no tracking.
+
+
+PRIVACY VAULT - HUONG DAN CAI DAT (macOS 10.15 tro len, chip Apple & Intel)
+==========================================================================
+
+1. Keo "Privacy Vault" tha vao thu muc "Applications" trong cua so nay.
+2. Mo Applications va nhap dup vao Privacy Vault.
+
+Ban thu nghiem nay chua duoc Apple notarize, nen lan dau macOS se bao
+"khong the xac minh" ung dung. De cho phep:
+
+  macOS 15 Sequoia tro len:
+    a. Nhap dup vao app, bam "Done" o hop canh bao.
+    b. Mo System Settings > Privacy & Security, keo xuong muc
+       "Privacy Vault was blocked..." va bam "Open Anyway".
+    c. Xac nhan bang mat khau / Touch ID. Chi can lam mot lan.
+
+  macOS 14 Sonoma tro xuong:
+    Chuot phai (Control-click) vao app > Open > Open.
+
+Kiem tra file tai ve: so sanh ma SHA-256 dang tren website voi:
+    shasum -a 256 ~/Downloads/PrivacyVault-*.dmg
+
+Du lieu cua ban khong bao gio roi khoi may. Khong tai khoan, khong theo doi.
