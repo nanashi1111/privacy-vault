@@ -2,13 +2,15 @@
 
 Private, offline vaults for photos, videos, files and notes — disguised as a calculator.
 
+**Project page:** [shippedcode.dev/portfolio/calcsafe](https://shippedcode.dev/portfolio/calcsafe/) — screenshots, how it works, and the macOS / Android downloads with SHA-256 checksums.
+
 | App | Platforms | Path |
 |---|---|---|
 | **CalcSafe** | Android, iOS | repository root (`lib/`) |
 | **Privacy Vault** | macOS, Windows, Linux | [`apps/privacy_vault`](apps/privacy_vault) |
 | **vault_core** — shared encryption & vault format (pure Dart) | all | [`packages/vault_core`](packages/vault_core) |
 
-Downloads are published on the [Releases](../../releases) page.
+Downloads are published on the [Releases](../../releases) page and on the [project page](https://shippedcode.dev/portfolio/calcsafe/#download), with install notes for the unnotarized macOS build and the preview APK.
 
 ## Features
 
